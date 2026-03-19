@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contain secrets — never commit!)
+.env
+
+# macOS system files
+.DS_Store
+
+# Build outputs
+dist/
+build/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# BullMQ / Redis (if any local persistence)
+*.rdb
+dump.rdb
+
+# Misc
+.qodo/
